@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MenuCell" id="gTV-IL-0wX" customClass="MenuCell" customModule="sketch_book" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="50" height="50"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="50" height="50"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="1jP-zf-vKK">
+                        <rect key="frame" x="2" y="2" width="46" height="46"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="quote" translatesAutoresizingMaskIntoConstraints="NO" id="ZJP-4D-9fe">
+                        <rect key="frame" x="2" y="2" width="46" height="46"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="1jP-zf-vKK" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="2" id="6IF-e5-amn"/>
+                <constraint firstItem="ZJP-4D-9fe" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="2" id="8S2-wO-aMf"/>
+                <constraint firstAttribute="trailing" secondItem="1jP-zf-vKK" secondAttribute="trailing" constant="2" id="ABY-HV-sXX"/>
+                <constraint firstAttribute="bottom" secondItem="1jP-zf-vKK" secondAttribute="bottom" constant="2" id="Big-MY-vgl"/>
+                <constraint firstItem="ZJP-4D-9fe" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="2" id="Nez-d2-WAt"/>
+                <constraint firstItem="1jP-zf-vKK" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="2" id="W6U-z7-9o3"/>
+                <constraint firstAttribute="trailing" secondItem="ZJP-4D-9fe" secondAttribute="trailing" constant="2" id="X1N-9X-Muu"/>
+                <constraint firstAttribute="bottom" secondItem="ZJP-4D-9fe" secondAttribute="bottom" constant="2" id="xsB-ES-7Z4"/>
+            </constraints>
+            <connections>
+                <outlet property="bgimageView" destination="1jP-zf-vKK" id="Tp1-s9-beK"/>
+                <outlet property="imageView" destination="ZJP-4D-9fe" id="CSl-2p-ifW"/>
+            </connections>
+            <point key="canvasLocation" x="132" y="67"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="quote" width="180" height="180"/>
+    </resources>
+</document>

@@ -1,0 +1,127 @@
+//
+//  SketchToolType.swift
+//  sketch-book
+//
+//  Created by Rezwan on 3/25/24.
+//
+
+import UIKit
+
+public enum SketchToolType:CaseIterable {
+    case pen
+    case eraser
+    case stamp
+    case line
+    case arrow
+    case rectangleStroke
+    case rectangleFill
+    case squareStroke
+    case squareleFill
+    case ellipseStroke
+    case ellipseFill
+    case cercle
+    case cercleFill
+    case star
+    case starFill
+    case fill
+    case svg7
+    case svg7Fill
+    case svg8
+    case svg8Fill
+    case svg9
+    case svg9Fill
+    case svg10
+    case svg10Fill
+    case svg11
+    case svg11Fill
+    case svg12
+    case svg12Fill
+    case svg13
+    case svg13Fill
+    case svg14
+    case svg14Fill
+    case svg15
+    case svg15Fill
+    case svg16
+    case svg16Fill
+    case svg17
+    case svg17Fill
+    case svg18
+    case svg18Fill
+    case svg19
+    case svg19Fill
+    case svg20
+    case svg20Fill
+    case svg21
+    case svg21Fill
+    case svg22
+    case svg22Fill
+    case svg23
+    case svg23Fill
+    case svg24
+    case svg24Fill
+    case svg25
+    case svg25Fill
+    case svg26
+    case svg26Fill
+    case svg27
+    case svg27Fill
+    case svg28
+    case svg28Fill
+    case svg29
+    case svg29Fill
+    case svg30
+    case svg30Fill
+    case svg31
+    case svg31Fill
+    case svg32
+    case svg32Fill
+    case svg33
+    case svg33Fill
+    case svg34
+    case svg34Fill
+    case svg35
+    case svg35Fill
+    case svg36
+    case svg36Fill
+    case svg37
+    case svg37Fill
+    case svg38
+    case svg38Fill
+    case svg39
+    case svg39Fill
+    case svg40
+    case svg40Fill
+    case svg41
+    case svg41Fill
+    case svg42
+    case svg42Fill
+    case svg43
+    case svg43Fill
+    case svg44
+    case svg44Fill
+    case svg45
+    case svg45Fill
+    case svg46
+    case svg46Fill
+    case svg47
+    case svg47Fill
+    case svg48
+    case svg48Fill
+    case svg49
+    case svg49Fill
+    case svg50
+    case svg50Fill
+    case svg51
+    case svg51Fill
+    case svg52
+    case svg52Fill
+    case svg53
+    case svg53Fill
+    case svg54
+    case svg54Fill
+    case svg55
+    case svg55Fill
+    
+    case Brush1
+}

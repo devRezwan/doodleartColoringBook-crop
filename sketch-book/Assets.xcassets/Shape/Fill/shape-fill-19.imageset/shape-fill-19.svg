@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #666;
+        stroke: #666;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M88.59,10H31.41c-5.5,0-9.96,4.46-9.96,9.96v57.19c0,5.5,4.46,9.96,9.96,9.96h15.38l13.22,22.89,13.22-22.89h15.38c5.5,0,9.96-4.46,9.96-9.96V19.96c0-5.5-4.46-9.96-9.96-9.96Z"/>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788.4" systemVersion="24G84" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Artwork" representedClassName="Artwork" syncable="YES">
+        <attribute name="id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="image" attributeType="Binary"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <relationship name="hasHistory" toMany="YES" deletionRule="Cascade" destinationEntity="History" inverseName="hasArtwork" inverseEntity="History"/>
+    </entity>
+    <entity name="Draft" representedClassName="Draft" syncable="YES" codeGenerationType="class">
+        <attribute name="image" optional="YES" attributeType="Binary"/>
+    </entity>
+    <entity name="History" representedClassName="History" syncable="YES">
+        <attribute name="redoA" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="redoB" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="redoG" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="redoR" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="time" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="undoA" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="undoB" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="undoG" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="undoR" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="undoX" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="undoY" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <relationship name="hasArtwork" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Artwork" inverseName="hasHistory" inverseEntity="Artwork"/>
+    </entity>
+    <entity name="Wheel" representedClassName="Wheel" syncable="YES" codeGenerationType="class">
+        <attribute name="col1" optional="YES" attributeType="String"/>
+        <attribute name="col2" optional="YES" attributeType="String"/>
+        <attribute name="col3" optional="YES" attributeType="String"/>
+        <attribute name="col4" optional="YES" attributeType="String"/>
+        <attribute name="col5" optional="YES" attributeType="String"/>
+        <attribute name="col6" optional="YES" attributeType="String"/>
+        <attribute name="col7" optional="YES" attributeType="String"/>
+        <attribute name="col8" optional="YES" attributeType="String"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="number" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+</model>

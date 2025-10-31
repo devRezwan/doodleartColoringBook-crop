@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: url(#New_Gradient_Swatch_copy);
+      }
+
+      .cls-5 {
+        fill: url(#New_Gradient_Swatch);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-7 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-8 {
+        fill: #e6e6e6;
+      }
+
+      .cls-9 {
+        fill: #414344;
+      }
+
+      .cls-10 {
+        fill: url(#New_Gradient_Swatch_copy_2);
+      }
+
+      .cls-11 {
+        fill: url(#New_Gradient_Swatch_copy_4);
+      }
+
+      .cls-12 {
+        fill: url(#New_Gradient_Swatch_copy-2);
+      }
+
+      .cls-2 {
+        stroke: gray;
+        stroke-linecap: round;
+        stroke-width: .5px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        stroke: #333;
+        stroke-width: .15px;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" x="15" y="15" width="90" height="90"/>
+    </clipPath>
+    <linearGradient id="New_Gradient_Swatch_copy_4" data-name="New Gradient Swatch copy 4" x1="35.6" y1="44.88" x2="84.4" y2="44.88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dcd7d4"/>
+      <stop offset=".06" stop-color="#cdc8c6"/>
+      <stop offset=".18" stop-color="#a6a2a4"/>
+      <stop offset=".26" stop-color="#89858b"/>
+      <stop offset=".5" stop-color="#f1f2f2"/>
+      <stop offset=".54" stop-color="#e2e3e3"/>
+      <stop offset=".62" stop-color="#bdbcbe"/>
+      <stop offset=".74" stop-color="#827d82"/>
+      <stop offset=".74" stop-color="#807b80"/>
+      <stop offset="1" stop-color="#cfd1d2"/>
+      <stop offset="1" stop-color="#a5a7aa"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_copy_2" data-name="New Gradient Swatch copy 2" x1="-6634.14" y1="320.21" x2="-6578.35" y2="320.21" gradientTransform="translate(6666.57 -213.21)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#252525"/>
+      <stop offset=".17" stop-color="#414141"/>
+      <stop offset=".19" stop-color="#555"/>
+      <stop offset=".21" stop-color="#616161"/>
+      <stop offset=".22" stop-color="#666"/>
+      <stop offset=".43" stop-color="#4d4d4d"/>
+      <stop offset=".45" stop-color="#494949"/>
+      <stop offset=".47" stop-color="#3e3e3e"/>
+      <stop offset=".49" stop-color="#2b2b2b"/>
+      <stop offset=".51" stop-color="#101010"/>
+      <stop offset=".52" stop-color="#000"/>
+      <stop offset=".6" stop-color="#000"/>
+      <stop offset=".61" stop-color="#181818"/>
+      <stop offset=".63" stop-color="#343434"/>
+      <stop offset=".64" stop-color="#4a4a4a"/>
+      <stop offset=".66" stop-color="#595959"/>
+      <stop offset=".69" stop-color="#636363"/>
+      <stop offset=".72" stop-color="#666"/>
+      <stop offset=".79" stop-color="#666"/>
+      <stop offset=".85" stop-color="#000"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch" data-name="New Gradient Swatch" x1="-6634.14" y1="357.33" x2="-6578.35" y2="357.33" gradientTransform="translate(6666.57 -287.46)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c28a2f"/>
+      <stop offset=".04" stop-color="#be7c15"/>
+      <stop offset=".04" stop-color="#cc8f2a"/>
+      <stop offset=".06" stop-color="#efc060"/>
+      <stop offset=".07" stop-color="#fdd476"/>
+      <stop offset=".31" stop-color="#d7a224"/>
+      <stop offset=".32" stop-color="#b07a11"/>
+      <stop offset=".34" stop-color="#966004"/>
+      <stop offset=".34" stop-color="#8d5700"/>
+      <stop offset=".39" stop-color="#794601"/>
+      <stop offset=".41" stop-color="#905c03"/>
+      <stop offset=".42" stop-color="#996404"/>
+      <stop offset=".56" stop-color="#ebc249"/>
+      <stop offset=".57" stop-color="#edcb5c"/>
+      <stop offset=".6" stop-color="#f3dd84"/>
+      <stop offset=".63" stop-color="#f7eca4"/>
+      <stop offset=".66" stop-color="#faf6ba"/>
+      <stop offset=".69" stop-color="#fcfcc8"/>
+      <stop offset=".71" stop-color="#fdffcd"/>
+      <stop offset=".72" stop-color="#f7f1b4"/>
+      <stop offset=".73" stop-color="#e9cf77"/>
+      <stop offset=".75" stop-color="#d8a52b"/>
+      <stop offset=".8" stop-color="#ecc34a"/>
+      <stop offset=".92" stop-color="#f6c75e"/>
+      <stop offset="1" stop-color="#d09e60"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient" x1="-6633.59" y1="362.2" x2="-6578.91" y2="362.2" gradientTransform="translate(-6546.57 427.2) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#252525"/>
+      <stop offset=".17" stop-color="#414141"/>
+      <stop offset=".19" stop-color="#555"/>
+      <stop offset=".21" stop-color="#616161"/>
+      <stop offset=".22" stop-color="#666"/>
+      <stop offset=".43" stop-color="#4d4d4d"/>
+      <stop offset=".45" stop-color="#494949"/>
+      <stop offset=".47" stop-color="#3e3e3e"/>
+      <stop offset=".49" stop-color="#2b2b2b"/>
+      <stop offset=".51" stop-color="#101010"/>
+      <stop offset=".52" stop-color="#000"/>
+      <stop offset=".6" stop-color="#000"/>
+      <stop offset=".61" stop-color="#181818"/>
+      <stop offset=".63" stop-color="#343434"/>
+      <stop offset=".64" stop-color="#4a4a4a"/>
+      <stop offset=".66" stop-color="#595959"/>
+      <stop offset=".69" stop-color="#636363"/>
+      <stop offset=".72" stop-color="#666"/>
+      <stop offset=".79" stop-color="#666"/>
+      <stop offset=".85" stop-color="#000"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_copy" data-name="New Gradient Swatch copy" x1="47.86" y1="35.78" x2="72.14" y2="35.78" gradientUnits="userSpaceOnUse">
+      <stop offset=".31" stop-color="#b1b3b5"/>
+      <stop offset=".46" stop-color="#b1b3b5"/>
+      <stop offset=".47" stop-color="#acaeb0"/>
+      <stop offset=".61" stop-color="#797a7c"/>
+      <stop offset=".72" stop-color="#595a5c"/>
+      <stop offset=".78" stop-color="#4e4f51"/>
+      <stop offset=".89" stop-color="#636466"/>
+      <stop offset="1" stop-color="#7d7e80"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_copy-2" data-name="New Gradient Swatch copy" x1="46.27" y1="46.78" x2="73.73" y2="46.78" xlink:href="#New_Gradient_Swatch_copy"/>
+  </defs>
+  <g id="Layer_17" data-name="Layer 17">
+    <circle class="cls-8" cx="60" cy="60" r="59.5"/>
+  </g>
+  <g id="Layer_3_copy" data-name="Layer 3 copy">
+    <g class="cls-7">
+      <g>
+        <g>
+          <g>
+            <line class="cls-2" x1="51.2" y1="23.5" x2="50.1" y2="37.5"/>
+            <path class="cls-2" d="M34.7,68.5c2.07-9.4,5.74-14.27,8.8-17,1.22-1.09,3.95-3.25,5.5-7,1.14-2.74,1.21-5.28,1.1-7"/>
+          </g>
+          <g>
+            <line class="cls-2" x1="68.8" y1="23.5" x2="69.9" y2="37.5"/>
+            <path class="cls-2" d="M85.3,68.5c-2.07-9.4-5.74-14.27-8.8-17-1.22-1.09-3.95-3.25-5.5-7-1.14-2.74-1.21-5.28-1.1-7"/>
+          </g>
+          <line class="cls-2" x1="51.2" y1="23.5" x2="68.8" y2="23.5"/>
+        </g>
+        <path class="cls-11" d="M44.02,51.39l-.33,.29c-3.65,3.25-6.36,8.06-8.09,14.32h48.79c-1.72-6.26-4.44-11.07-8.09-14.32l-.33-.29c-1.32-1.16-3.79-3.31-5.24-6.8-.91-2.19-1.28-4.57-1.12-7.09l-1.08-13.75h-17.09l-1.08,13.75c.16,2.52-.21,4.9-1.12,7.09-1.45,3.49-3.91,5.65-5.24,6.8Z"/>
+        <g>
+          <rect class="cls-10" x="32.5" y="73.74" width="55" height="66.51" transform="translate(120 213.99) rotate(-180)"/>
+          <rect class="cls-5" x="32.5" y="66.01" width="55" height="7.73" transform="translate(120 139.74) rotate(-180)"/>
+        </g>
+        <polygon class="cls-6" points="33.05 66.01 33.05 64.56 35.74 64 84.26 64 86.95 64.56 86.95 66.01 33.05 66.01"/>
+        <g>
+          <rect class="cls-9" x="47.35" y="34" width="25.3" height="4"/>
+          <rect class="cls-4" x="47.86" y="34" width="24.29" height="3.56"/>
+        </g>
+        <g>
+          <rect class="cls-9" x="45.7" y="45" width="28.6" height="4"/>
+          <rect class="cls-12" x="46.27" y="45" width="27.46" height="3.56"/>
+        </g>
+        <g>
+          <line class="cls-3" x1="49" y1="34" x2="49" y2="37"/>
+          <line class="cls-3" x1="50.1" y1="34" x2="50.1" y2="37"/>
+          <line class="cls-3" x1="51.2" y1="34" x2="51.2" y2="37"/>
+          <line class="cls-3" x1="52.3" y1="34" x2="52.3" y2="37"/>
+          <line class="cls-3" x1="53.4" y1="34" x2="53.4" y2="37"/>
+          <line class="cls-3" x1="54.5" y1="34" x2="54.5" y2="37"/>
+          <line class="cls-3" x1="55.6" y1="34" x2="55.6" y2="37"/>
+          <line class="cls-3" x1="56.7" y1="34" x2="56.7" y2="37"/>
+          <line class="cls-3" x1="57.8" y1="34" x2="57.8" y2="37"/>
+          <line class="cls-3" x1="58.9" y1="34" x2="58.9" y2="37"/>
+          <line class="cls-3" x1="60" y1="34" x2="60" y2="37"/>
+          <line class="cls-3" x1="60" y1="34" x2="60" y2="37"/>
+          <line class="cls-3" x1="61.1" y1="34" x2="61.1" y2="37"/>
+          <line class="cls-3" x1="62.2" y1="34" x2="62.2" y2="37"/>
+          <line class="cls-3" x1="63.3" y1="34" x2="63.3" y2="37"/>
+          <line class="cls-3" x1="64.4" y1="34" x2="64.4" y2="37"/>
+          <line class="cls-3" x1="65.5" y1="34" x2="65.5" y2="37"/>
+          <line class="cls-3" x1="66.6" y1="34" x2="66.6" y2="37"/>
+          <line class="cls-3" x1="67.7" y1="34" x2="67.7" y2="37"/>
+          <line class="cls-3" x1="68.8" y1="34" x2="68.8" y2="37"/>
+          <line class="cls-3" x1="69.9" y1="34" x2="69.9" y2="37"/>
+          <line class="cls-3" x1="71" y1="34" x2="71" y2="37"/>
+        </g>
+        <g>
+          <line class="cls-3" x1="47.35" y1="45" x2="47.35" y2="48"/>
+          <line class="cls-3" x1="48.45" y1="45" x2="48.45" y2="48"/>
+          <line class="cls-3" x1="49.55" y1="45" x2="49.55" y2="48"/>
+          <line class="cls-3" x1="50.65" y1="45" x2="50.65" y2="48"/>
+          <line class="cls-3" x1="51.75" y1="45" x2="51.75" y2="48"/>
+          <line class="cls-3" x1="52.85" y1="45" x2="52.85" y2="48"/>
+          <line class="cls-3" x1="53.95" y1="45" x2="53.95" y2="48"/>
+          <line class="cls-3" x1="55.05" y1="45" x2="55.05" y2="48"/>
+          <line class="cls-3" x1="56.15" y1="45" x2="56.15" y2="48"/>
+          <line class="cls-3" x1="57.25" y1="45" x2="57.25" y2="48"/>
+          <line class="cls-3" x1="58.35" y1="45" x2="58.35" y2="48"/>
+          <line class="cls-3" x1="59.45" y1="45" x2="59.45" y2="48"/>
+          <line class="cls-3" x1="59.45" y1="45" x2="59.45" y2="48"/>
+          <line class="cls-3" x1="60.55" y1="45" x2="60.55" y2="48"/>
+          <line class="cls-3" x1="61.65" y1="45" x2="61.65" y2="48"/>
+          <line class="cls-3" x1="62.75" y1="45" x2="62.75" y2="48"/>
+          <line class="cls-3" x1="63.85" y1="45" x2="63.85" y2="48"/>
+          <line class="cls-3" x1="64.95" y1="45" x2="64.95" y2="48"/>
+          <line class="cls-3" x1="66.05" y1="45" x2="66.05" y2="48"/>
+          <line class="cls-3" x1="67.15" y1="45" x2="67.15" y2="48"/>
+          <line class="cls-3" x1="68.25" y1="45" x2="68.25" y2="48"/>
+          <line class="cls-3" x1="69.35" y1="45" x2="69.35" y2="48"/>
+          <line class="cls-3" x1="70.45" y1="45" x2="70.45" y2="48"/>
+          <line class="cls-3" x1="71.55" y1="45" x2="71.55" y2="48"/>
+          <line class="cls-3" x1="72.65" y1="45" x2="72.65" y2="48"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

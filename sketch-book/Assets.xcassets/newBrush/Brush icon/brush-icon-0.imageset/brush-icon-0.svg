@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-4 {
+        opacity: .1;
+      }
+
+      .cls-5 {
+        fill: #e6e6e6;
+      }
+
+      .cls-6 {
+        fill: url(#New_Gradient_Swatch_copy_4);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-11 {
+        opacity: .2;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" x="15" y="15" width="90" height="90"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-9701.61" y1="324.74" x2="-9671.18" y2="324.74" gradientTransform="translate(9746.57 -222.28)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#151515"/>
+      <stop offset=".15" stop-color="#252525"/>
+      <stop offset=".17" stop-color="#414141"/>
+      <stop offset=".19" stop-color="#555"/>
+      <stop offset=".21" stop-color="#616161"/>
+      <stop offset=".22" stop-color="#666"/>
+      <stop offset=".43" stop-color="#4d4d4d"/>
+      <stop offset=".45" stop-color="#494949"/>
+      <stop offset=".47" stop-color="#3e3e3e"/>
+      <stop offset=".49" stop-color="#2b2b2b"/>
+      <stop offset=".51" stop-color="#101010"/>
+      <stop offset=".52" stop-color="#000"/>
+      <stop offset=".6" stop-color="#000"/>
+      <stop offset=".61" stop-color="#181818"/>
+      <stop offset=".63" stop-color="#343434"/>
+      <stop offset=".64" stop-color="#4a4a4a"/>
+      <stop offset=".66" stop-color="#595959"/>
+      <stop offset=".69" stop-color="#636363"/>
+      <stop offset=".72" stop-color="#666"/>
+      <stop offset=".79" stop-color="#666"/>
+      <stop offset=".85" stop-color="#000"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-9701.61" y1="361.86" x2="-9671.18" y2="361.86" gradientTransform="translate(9746.57 -296.52)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c28a2f"/>
+      <stop offset=".04" stop-color="#be7c15"/>
+      <stop offset=".04" stop-color="#cc8f2a"/>
+      <stop offset=".06" stop-color="#efc060"/>
+      <stop offset=".07" stop-color="#fdd476"/>
+      <stop offset=".31" stop-color="#d7a224"/>
+      <stop offset=".32" stop-color="#b07a11"/>
+      <stop offset=".34" stop-color="#966004"/>
+      <stop offset=".34" stop-color="#8d5700"/>
+      <stop offset=".39" stop-color="#794601"/>
+      <stop offset=".41" stop-color="#905c03"/>
+      <stop offset=".42" stop-color="#996404"/>
+      <stop offset=".56" stop-color="#ebc249"/>
+      <stop offset=".57" stop-color="#edcb5c"/>
+      <stop offset=".6" stop-color="#f3dd84"/>
+      <stop offset=".63" stop-color="#f7eca4"/>
+      <stop offset=".66" stop-color="#faf6ba"/>
+      <stop offset=".69" stop-color="#fcfcc8"/>
+      <stop offset=".71" stop-color="#fdffcd"/>
+      <stop offset=".72" stop-color="#f7f1b4"/>
+      <stop offset=".73" stop-color="#e9cf77"/>
+      <stop offset=".75" stop-color="#d8a52b"/>
+      <stop offset=".8" stop-color="#ecc34a"/>
+      <stop offset=".92" stop-color="#f6c75e"/>
+      <stop offset="1" stop-color="#d09e60"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="-9698.42" y1="372.25" x2="-9674.44" y2="372.25" gradientTransform="translate(-9626.57 427.2) rotate(-180)" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="-9700.06" y1="367.92" x2="-9672.72" y2="367.92" gradientTransform="translate(9746.52 -308.65)" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-5" x1="-9698.42" y1="373.78" x2="-9674.44" y2="373.78" gradientTransform="translate(-9626.57 427.2) rotate(-180)" xlink:href="#linear-gradient"/>
+    <linearGradient id="New_Gradient_Swatch_copy_4" data-name="New Gradient Swatch copy 4" x1="-2161.36" y1="-1986.87" x2="-2161.36" y2="-1966.3" gradientTransform="translate(-1916.59 2208.12) rotate(90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dcd7d4"/>
+      <stop offset=".06" stop-color="#cdc8c6"/>
+      <stop offset=".18" stop-color="#a6a2a4"/>
+      <stop offset=".26" stop-color="#89858b"/>
+      <stop offset=".5" stop-color="#f1f2f2"/>
+      <stop offset=".54" stop-color="#e2e3e3"/>
+      <stop offset=".62" stop-color="#bdbcbe"/>
+      <stop offset=".74" stop-color="#827d82"/>
+      <stop offset=".74" stop-color="#807b80"/>
+      <stop offset="1" stop-color="#cfd1d2"/>
+      <stop offset="1" stop-color="#a5a7aa"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_17" data-name="Layer 17">
+    <circle class="cls-5" cx="60" cy="60" r="59.5"/>
+  </g>
+  <g id="Layer_15" data-name="Layer 15">
+    <g class="cls-3">
+      <g>
+        <g>
+          <rect class="cls-2" x="45" y="69.21" width="30" height="66.51" transform="translate(120 204.93) rotate(-180)"/>
+          <rect class="cls-9" x="45" y="61.48" width="30" height="7.73" transform="translate(120 130.68) rotate(-180)"/>
+          <polygon class="cls-7" points="48.18 57.08 48.18 54.02 49.36 52.83 70.64 52.83 71.82 54.02 71.82 57.08 48.18 57.08"/>
+          <rect class="cls-8" x="46.5" y="57.08" width="26.95" height="4.4" transform="translate(119.95 118.55) rotate(-180)"/>
+          <polygon class="cls-10" points="48.18 54.02 71.82 54.02 70.64 52.83 59.88 52.83 49.36 52.83 48.18 54.02"/>
+          <polygon class="cls-11" points="48.18 54.02 49.36 52.83 70.64 52.83 71.82 54.02 48.18 54.02"/>
+        </g>
+        <path d="M60,22c-3.02,0-5.48,10.59-5.5,23.69h11c-.02-13.1-2.48-23.69-5.5-23.69Z"/>
+        <polygon class="cls-6" points="66.01 40.69 60.26 40.69 60.04 40.69 53.99 40.69 49.71 52.83 70.29 52.83 66.01 40.69"/>
+        <polygon class="cls-4" points="66.01 40.69 60.26 40.69 60.04 40.69 53.99 40.69 49.71 52.83 70.29 52.83 66.01 40.69"/>
+      </g>
+    </g>
+  </g>
+</svg>

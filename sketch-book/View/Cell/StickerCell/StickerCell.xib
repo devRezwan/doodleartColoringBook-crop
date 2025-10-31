@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="StickerCell" id="gTV-IL-0wX" customClass="StickerCell" customModule="sketch_book" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="LGA-F8-DJ2">
+                        <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lock" translatesAutoresizingMaskIntoConstraints="NO" id="CEB-Pf-dXf">
+                        <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="LGA-F8-DJ2" secondAttribute="bottom" id="3PF-Ta-fib"/>
+                <constraint firstAttribute="trailing" secondItem="CEB-Pf-dXf" secondAttribute="trailing" id="9f4-P8-InL"/>
+                <constraint firstItem="LGA-F8-DJ2" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="C7R-MM-IGp"/>
+                <constraint firstItem="CEB-Pf-dXf" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="SEF-Jl-ycb"/>
+                <constraint firstAttribute="bottom" secondItem="CEB-Pf-dXf" secondAttribute="bottom" id="lKL-pW-bHZ"/>
+                <constraint firstItem="CEB-Pf-dXf" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="mPL-gS-5pd"/>
+                <constraint firstItem="LGA-F8-DJ2" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="x2t-Ie-Knl"/>
+                <constraint firstAttribute="trailing" secondItem="LGA-F8-DJ2" secondAttribute="trailing" id="zwc-Bb-YHg"/>
+            </constraints>
+            <connections>
+                <outlet property="imageView" destination="LGA-F8-DJ2" id="v18-jW-1c8"/>
+                <outlet property="lockImageView" destination="CEB-Pf-dXf" id="6cC-W6-C0R"/>
+            </connections>
+            <point key="canvasLocation" x="132" y="66"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="lock" width="60" height="60"/>
+    </resources>
+</document>

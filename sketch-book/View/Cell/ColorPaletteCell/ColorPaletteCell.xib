@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ColorPaletteCell" id="gTV-IL-0wX" customClass="ColorPaletteCell" customModule="sketch_book" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="334" height="180"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="334" height="180"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0N2-Cf-XCq">
+                        <rect key="frame" x="0.0" y="0.0" width="334" height="180"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Kmf-MQ-qJV">
+                                <rect key="frame" x="0.0" y="0.0" width="334" height="50"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Dark &amp; Earthy" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="bWH-7M-cIP">
+                                        <rect key="frame" x="10" y="16.5" width="229" height="17.5"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gbc-0c-ZMp">
+                                        <rect key="frame" x="249" y="7.5" width="35" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="35" id="Trz-BC-1Jk"/>
+                                            <constraint firstAttribute="height" constant="35" id="tXG-yy-eWK"/>
+                                        </constraints>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="palette-delete"/>
+                                        <connections>
+                                            <action selector="deleteAction:" destination="gTV-IL-0wX" eventType="touchUpInside" id="hO5-Ei-w1K"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f1o-QL-7Hu">
+                                        <rect key="frame" x="289" y="5" width="40" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="40" id="g8U-bk-yB5"/>
+                                            <constraint firstAttribute="height" constant="40" id="jAp-GY-Nbz"/>
+                                        </constraints>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="palette-pin-off"/>
+                                        <connections>
+                                            <action selector="pinButtonAction:" destination="gTV-IL-0wX" eventType="touchUpInside" id="mse-cH-gkh"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="f1o-QL-7Hu" secondAttribute="trailing" constant="5" id="1no-P6-T7Z"/>
+                                    <constraint firstItem="f1o-QL-7Hu" firstAttribute="leading" secondItem="gbc-0c-ZMp" secondAttribute="trailing" constant="5" id="cHE-Xc-vjr"/>
+                                    <constraint firstItem="f1o-QL-7Hu" firstAttribute="centerY" secondItem="Kmf-MQ-qJV" secondAttribute="centerY" id="fNB-Ua-EIP"/>
+                                    <constraint firstAttribute="height" constant="50" id="ffv-s0-xxr"/>
+                                    <constraint firstItem="bWH-7M-cIP" firstAttribute="centerY" secondItem="Kmf-MQ-qJV" secondAttribute="centerY" id="hHk-hO-w3E"/>
+                                    <constraint firstItem="gbc-0c-ZMp" firstAttribute="leading" secondItem="bWH-7M-cIP" secondAttribute="trailing" constant="10" id="knf-0d-mdf"/>
+                                    <constraint firstItem="bWH-7M-cIP" firstAttribute="leading" secondItem="Kmf-MQ-qJV" secondAttribute="leading" constant="10" id="o1q-Hj-wJM"/>
+                                    <constraint firstItem="gbc-0c-ZMp" firstAttribute="centerY" secondItem="Kmf-MQ-qJV" secondAttribute="centerY" id="rdB-ea-x8l"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Kmf-MQ-qJV" firstAttribute="top" secondItem="0N2-Cf-XCq" secondAttribute="top" id="a0c-Dw-K3X"/>
+                            <constraint firstAttribute="trailing" secondItem="Kmf-MQ-qJV" secondAttribute="trailing" id="eCU-uI-5Ux"/>
+                            <constraint firstItem="Kmf-MQ-qJV" firstAttribute="leading" secondItem="0N2-Cf-XCq" secondAttribute="leading" id="jkU-F0-TwB"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="0N2-Cf-XCq" secondAttribute="trailing" id="J2w-Qv-rE0"/>
+                <constraint firstItem="0N2-Cf-XCq" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="VPa-8K-e4c"/>
+                <constraint firstItem="0N2-Cf-XCq" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="f02-5K-KI6"/>
+                <constraint firstAttribute="bottom" secondItem="0N2-Cf-XCq" secondAttribute="bottom" id="tV2-Gf-LkS"/>
+            </constraints>
+            <connections>
+                <outlet property="deleteButton" destination="gbc-0c-ZMp" id="t94-mE-fbO"/>
+                <outlet property="pinButton" destination="f1o-QL-7Hu" id="GKW-AZ-1zW"/>
+                <outlet property="titleTextField" destination="bWH-7M-cIP" id="YrO-IG-3mB"/>
+            </connections>
+            <point key="canvasLocation" x="131.8840579710145" y="65.625"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="palette-delete" width="60" height="60"/>
+        <image name="palette-pin-off" width="60" height="60"/>
+    </resources>
+</document>

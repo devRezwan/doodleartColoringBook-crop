@@ -1,0 +1,7 @@
+${PODS_ROOT}/Target Support Files/Pods-doodleart/Pods-doodleart-resources.sh
+${PODS_ROOT}/ChartboostSDK/ChartboostSDKResources.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/Google-Mobile-Ads-SDK/GoogleMobileAdsResources.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/GoogleUserMessagingPlatform/UserMessagingPlatformResources.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/IronSourceAdMobAdapter/ISAdMobResources.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/IronSourceSDK/IronSourcePrivacyInfo.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/smaato-ios-sdk/SmaatoResources.bundle
